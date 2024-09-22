@@ -1,4 +1,3 @@
-{| class="wikitable"
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Method  || BlendAnimation || oldPage (int32), oldConfig (ImageDisplayControl+DisplayOutputConfig), blender (ComicDisplayControl+BlendAnimationHandler), mode (ComicDisplayControl+BlendAnimationMode) || void
 |-
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Method  || BlendAnimation || oldPage (int32), oldConfig (ImageDisplayControl+DisplayOutputConfig) || void
@@ -242,4 +241,4 @@
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Propierty  || Visible ||  || bool || get/set
 |-
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Propierty  || Width ||  || int32 || get/set
-|}
+
