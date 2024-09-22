@@ -1,3 +1,7 @@
+|          NameSpace                          |                      Class                                       |   Type     |      Name      |                            
+                                                                   Prameters                                                                                               
+                                         | Return |  Access |
+|---------------------------------------------|------------------------------------------------------------------|------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|    
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Method  || BlendAnimation || oldPage (int32), oldConfig (ImageDisplayControl+DisplayOutputConfig), blender (ComicDisplayControl+BlendAnimationHandler), mode (ComicDisplayControl+BlendAnimationMode) || void
 |-
 | cYo.Projects.ComicRack.Engine.Display.Forms || cYo.Projects.ComicRack.Engine.Display.Forms.ComicDisplayControl ||  Method  || BlendAnimation || oldPage (int32), oldConfig (ImageDisplayControl+DisplayOutputConfig) || void
